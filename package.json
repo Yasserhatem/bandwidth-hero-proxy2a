@@ -8,7 +8,7 @@
     "test": "jest tests/index.test.js"
   },
   "dependencies": {
-    "jimp": "^0.16.13",
+    "jimp": "^1.6.1",
     "node-fetch": "^2.7.0",
     "jest": "^27.4.5"
   }
